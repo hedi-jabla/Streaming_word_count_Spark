@@ -1,0 +1,5 @@
+python interactive_server.py
+
+set PYSPARK_PYTHON=python
+set PYSPARK_DRIVER_PYTHON=python
+python streaming_wordcount\streaming_wordcount.py
